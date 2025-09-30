@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Grow a Garden</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; }
+    header { background: #28a745; color: white; padding: 15px; text-align: center; }
+    header h1 { margin: 0; }
+    .products, .details { display: none; padding: 20px; }
+    .products.active, .details.active { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .product, .detail-box { background: white; border: 1px solid #ddd; border-radius: 10px; padding: 15px; text-align: center; cursor: pointer; }
+    .product img, .detail-box img { max-width: 100%; border-radius: 8px; }
+    .detail-box { grid-column: span 2; }
+    .buy-btn { background: #28a745; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; margin-top: 15px; }
+    .buy-btn:hover { background: #218838; }
+    .back { display: block; margin: 15px auto; text-align: center; color: #28a745; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌱 Shop Grow a Garden</h1>
+    <p>Nhận cày thuê & bán acc</p>
+    <p>Nhan tin qua facebook de mua cac dich vu</p>
+  </header>
+
+  <!-- Danh sách sản phẩm -->
+  <div class="products active" id="product-list">
+    <div class="product" onclick="showDetail(1)">
+      <img src="download.jpg" alt="Gói cày thuê event">
+      <h3>Gói cày thuê event Fall</h3>
+      <p>50k</p>
+    </div>
+
+    <div class="product" onclick="showDetail(2)">
+      <img src="acc.jpg" alt="Acc Grow a Garden">
+      <h3>Acc Grow a Garden</h3>
+    </div>
+
+    <div class="product" onclick="showDetail(3)">
+      <img src="pet.jpg" alt="pet">
+      <h3>Pet</h3>
+    </div>
+  </div>
+
+  <!-- Trang chi tiết sản phẩm -->
+  <div class="details" id="detail-1">
+    <div class="detail-box">
+      <img src="download.jpg" alt="Gói cày thuê Fall Egg">
+      <h2>Gói cày thuê Fall Egg</h2>
+      <p>Dịch vụ cày thuê trong 24h.</p>
+      <p><strong>Giá: 50k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+  </div>
+
+  <div class="details" id="detail-2">
+    <div class="detail-box">
+      <img src="candy.jpg" alt="Acc Grow a Garden có Candy">
+      <h2>Acc Grow a Garden có Candy</h2>
+      <p>Acc Candy.</p>
+      <p><strong>Giá: 1200k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+
+    <div class="detail-box">
+      <img src="bone.jpg" alt="Acc Grow a Garden có BoneBlosson">
+      <h2>Acc Grow a Garden có BoneBlosson</h2>
+      <p>Acc BoneBlosson.</p>
+      <p><strong>Giá: 1500k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+  </div>
+
+  <div class="details" id="detail-3">
+    <div class="detail-box">
+      <img src="shopping.avif" alt="Dragonfly">
+      <h2>Dragonfly</h2>
+      <p>Pet Dragonfly</p>
+      <p>Số lượng: Còn 2 con</p>
+      <p><strong>Giá: 89k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+      <div class="detail-box">
+      <img src="barnowl.jpg" alt="Dragonfly">
+      <h2>BarnOwl</h2>
+      <p>Pet BarnOwl</p>
+      <p>Số lượng: Còn 1 con</p>
+      <p><strong>Giá: 99k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+    <div class="detail-box">
+      <img src="swan.jpg" alt="Swan">
+      <h2>Swan</h2>
+      <p>Pet Swan</p>
+      <p>Số lượng: Còn 1 con</p>
+      <p><strong>Giá: 189k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+    <div class="detail-box">
+      <img src="chikenzombie.jpg" alt="Swan">
+      <h2>ChickenZombie</Cap></h2>
+      <p>Pet ChickenZombie</p>
+      <p>Số lượng: Còn 1 con</p>
+      <p><strong>Giá: 60k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+
+      <div class="detail-box">
+      <img src="echofrog.jpg" alt="Swan">
+      <h2>Echofrog</Cap></h2>
+      <p>Pet Echofrog</p>
+      <p>Số lượng: Còn 2 con</p>
+      <p><strong>Giá: 99k</strong></p>
+      <button class="buy-btn" onclick="buy()">Mua ngay</button>
+      <a href="#" class="back" onclick="goBack()">← Quay lại shop</a>
+    </div>
+  </div>
+  </div>
+
+  <script>
+    function showDetail(id) {
+      document.getElementById("product-list").classList.remove("active");
+      document.querySelectorAll(".details").forEach(el => el.classList.remove("active"));
+      document.getElementById("detail-" + id).classList.add("active");
+    }
+
+    function goBack() {
+      document.querySelectorAll(".details").forEach(el => el.classList.remove("active"));
+      document.getElementById("product-list").classList.add("active");
+    }
+
+    function buy() {
+      window.location.href = "https://www.facebook.com/profile.php?id=61569726819998&locale=vi_VN";
+    }
+  </script>
+</body>
+</html>
